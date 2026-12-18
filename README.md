@@ -1,75 +1,83 @@
 # Programación Orientada a Objetos (POOB)
 
-Agrupa los laboratorios individuales del curso y los proyectos desarrollados en equipo.
+Agrupa las actividades académicas del curso: laboratorios, el parcial del primer tercio y los dos proyectos.
 
 Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
-## Autor
+## Sobre la materia
 
-[JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
-Escuela Colombiana de Ingeniería Julio Garavito
+**Programación Orientada a Objetos (POOB)**  
+Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
+Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
+
+**Profesor:** MARÍA IRMA DÍAZ ROZO  
+**Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
 ## Estructura del proyecto
 
 ```
-Programacion-Orientada-a-Objetos/
-├── Laboratorios/
-│   ├── Formas-Geometricas-y-Torre-de-Hanoi-POOB/
-│   ├── Calculadora-Relacional-Diseno-y-Pruebas-POOB/
-│   ├── Automata-Celular-Herencia-e-Interfaces-POOB/
-│   ├── Excepciones-Tienda-de-Disfraces-POOB/
-│   ├── Interfaz-Grafica-Clustering-POOB/
-│   └── Persistencia-Replicate-POOB/
-└── Proyectos/
-    ├── TILTING-TILES-POOB/
-    └── POOBvsZOMBIES-POOB/
+📦 Programacion-Orientada-a-Objetos
+ ┣ 📂 Laboratorios/                                   # Laboratorios del curso, en orden
+ ┃ ┣ 🔗 Formas-Geometricas-y-Torre-de-Hanoi-POOB        # Laboratorio 1: clases y objetos con el proyecto shapes
+ ┃ ┣ 🔗 Calculadora-Relacional-Diseno-y-Pruebas-POOB    # Laboratorio 2: diseño y pruebas de la calculadora relacional
+ ┃ ┣ 🔗 Automata-Celular-Herencia-e-Interfaces-POOB     # Laboratorio 3: herencia e interfaces en el autómata replicate
+ ┃ ┣ 🔗 Excepciones-Tienda-de-Disfraces-POOB            # Laboratorio 4: excepciones en la tienda de disfraces
+ ┃ ┣ 🔗 Interfaz-Grafica-Clustering-POOB                # Laboratorio 5: interfaz gráfica en Swing del juego Clustering
+ ┃ ┗ 🔗 Persistencia-Replicate-POOB                     # Laboratorio 6: persistencia en replicate
+ ┣ 📂 Parciales/                                      # Parciales
+ ┃ ┗ 🔗 ECISanitas-POOB                                 # Parcial del primer tercio: modelo de clases de ECISanitas
+ ┣ 📂 Proyectos/                                      # Proyectos del curso
+ ┃ ┣ 🔗 TILTING-TILES-POOB                              # Proyecto inicial: rompecabezas de fichas que se inclinan
+ ┃ ┗ 🔗 POOBvsZOMBIES-POOB                              # Proyecto final: juego de plantas contra zombis
+ ┣ ⚙️ .gitmodules                                      # Rutas y URL de los submódulos
+ ┗ 📄 README.md                                       # Este archivo
 ```
 
 ## Temas del curso
 
-El curso recorre el ciclo completo de diseño y construcción de software orientado a objetos, desde los fundamentos hasta la construcción de aplicaciones completas con interfaz gráfica y persistencia:
+El curso va de los conceptos de clases y objetos a aplicaciones completas con interfaz gráfica y persistencia:
 
-- **Fundamentos**: metodologías ágiles (Manifiesto Ágil, XP), principios SOLID, y los conceptos base de clases y objetos en Java (tipos primitivos, modificadores de acceso, `==` vs. `equals`).
-- **Encapsulamiento, ocultación de información y sobrecarga**: los tres pilares iniciales del diseño orientado a objetos.
-- **Relaciones entre objetos**: asociación, enlaces, multiplicidad, agregación y composición.
-- **Herencia y polimorfismo**: sobreescritura de métodos, uso de `super`, jerarquías de clases y clases abstractas.
-- **Interfaces**: contratos de comportamiento y su diferencia con las clases abstractas.
-- **Excepciones**: jerarquía `Throwable`/`Error`/`Exception`, excepciones chequeadas vs. no chequeadas, `try`/`catch`/`finally`, propagación y excepciones personalizadas.
-- **Interfaces gráficas**: componentes AWT/Swing, patrón Modelo-Vista-Controlador (MVC), contenedores, layouts y manejo de eventos.
-- **Colecciones**: listas, mapas, conjuntos y genéricos, con su rol de encapsulamiento y delegación.
-- **Persistencia**: serialización de objetos y entrada/salida a archivos de texto plano.
-- **De diseño a código**: cómo traducir un plano de objetos (diagrama de clases) a una implementación completa en Java, incluyendo pruebas de aceptación.
+- Clases y objetos en Java, encapsulamiento, ocultación de información y sobrecarga.
+- Relaciones entre objetos: asociación, multiplicidad, agregación y composición.
+- Herencia, polimorfismo y clases abstractas.
+- Interfaces y su diferencia con las clases abstractas.
+- Excepciones: chequeadas y no chequeadas, propagación y excepciones propias.
+- Interfaces gráficas con Swing y el patrón Modelo-Vista-Controlador.
+- Colecciones y genéricos.
+- Persistencia: serialización y archivos de texto.
+- Del diagrama de clases al código, con pruebas de unidad y de aceptación.
+- Prácticas de XP: diseño simple, refactorización y propiedad colectiva del código.
 
 ## Cosas a tener en cuenta
 
-- Los laboratorios se desarrollan sobre proyectos BlueJ, con arquitectura por capas (`domain`/`presentation`) y pruebas unitarias en JUnit.
-- Cada laboratorio retoma y extiende el proyecto del laboratorio anterior del mismo tercio (por ejemplo, `Automata-Celular-Herencia-e-Interfaces-POOB` y `Persistencia-Replicate-POOB` parten ambos del proyecto `replicate`).
-- `Calculadora-Relacional-Diseno-y-Pruebas-POOB` (laboratorio 2, primer tercio) documenta el enunciado real del laboratorio, pero el código nunca llegó a subirse a GitHub en su momento — el repositorio conserva ese estado real en vez de fabricar una implementación.
-- `TILTING-TILES-POOB` y `POOBvsZOMBIES-POOB` son proyectos desarrollados en equipo (2-3 integrantes) como entregas finales del curso.
+- Cada laboratorio parte de un proyecto base de BlueJ; el 3 y el 6 trabajan sobre el mismo autómata, `replicate`.
+- El laboratorio 2 conserva solo el enunciado: su código no llegó a subirse.
+- Los proyectos se hicieron en equipo y se entregaron por ciclos.
 
 ## Herramientas
 
-- Java (BlueJ, compilación/documentación/pruebas también desde consola: javac, javadoc, jar)
-- JUnit
-- Swing / AWT
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="60" alt="Logo de Java" title="Java" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" width="60" alt="Logo de JUnit" title="JUnit" />&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Duke_%28Java_mascot%29_waving.svg" width="60" alt="Duke, la mascota de Java, por Swing" title="Swing" />&nbsp;&nbsp;
+  <img src="https://www.bluej.org/bluej-icon-256-2x.png" width="60" alt="Logo de BlueJ" title="BlueJ" />&nbsp;&nbsp;
+  <img src="https://astah.net/wp-content/themes/AstahWP/assets/favicon/apple-touch-icon.png" width="60" alt="Logo de Astah" title="Astah" />
+</p>
 
-## Profesores
-
-Santiago Rocha Durán (teoría) y María Irma Díaz Rozo (laboratorio).
+- **Java y [BlueJ](https://www.bluej.org/):** todos los laboratorios, el parcial y los proyectos; desde el laboratorio 3, también la compilación y la documentación desde la consola.
+- **JUnit:** las pruebas de los laboratorios y de POOBvsZOMBIES.
+- **Swing:** las interfaces gráficas del laboratorio 5 en adelante y de POOBvsZOMBIES.
+- **[Astah](https://astah.net/):** los diagramas de clases del parcial y de los proyectos.
 
 ## Cómo usar este repositorio
 
-Este repositorio no contiene código directamente: es una colección de repositorios independientes (laboratorios y proyectos), organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
+Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas. Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
 
-- **Para consultar una actividad puntual**: entra directamente a su carpeta en GitHub (o navega el submódulo) y revisa su propio README.
-- **Para tener todo el contenido en tu máquina**:
+> [!TIP]
+> En GitHub, al entrar a la carpeta de una actividad se abre su repositorio, con su propio README.
 
-```bash
-git clone --recurse-submodules https://github.com/JuanGuayazanC/Programacion-Orientada-a-Objetos.git
-```
+## Acceso y aportes
 
-Si ya clonaste el repositorio sin submódulos:
+Si quieres ver las actividades o contribuir, [abre un issue](https://github.com/JuanGuayazanC/Programacion-Orientada-a-Objetos/issues/new) en este repositorio.
 
-```bash
-git submodule update --init --recursive
-```
+Explora, estudia y colabora. 🌱
