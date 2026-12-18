@@ -30,3 +30,6 @@
 	path = Laboratorios/Calculadora-Relacional-Diseno-y-Pruebas-POOB
 	url = https://github.com/JuanGuayazanC/Calculadora-Relacional-Diseno-y-Pruebas-POOB.git
 	branch = main
+[submodule "Parciales/ECISanitas-POOB"]
+	path = Parciales/ECISanitas-POOB
+	url = https://github.com/JuanGuayazanC/ECISanitas-POOB.git
