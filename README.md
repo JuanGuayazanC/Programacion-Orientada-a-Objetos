@@ -17,6 +17,8 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 
 ```
 📦 Programacion-Orientada-a-Objetos
+ ┣ 📂 Recursos/                                       # Material de clase
+ ┃ ┗ 🔗 Ecitroniks-Preparcial-POOB                     # Recurso: preparcial Ecitroniks
  ┣ 📂 Laboratorios/                                   # Laboratorios del curso, en orden
  ┃ ┣ 🔗 Formas-Geometricas-y-Torre-de-Hanoi-POOB        # Laboratorio 1: clases y objetos con el proyecto shapes
  ┃ ┣ 🔗 Calculadora-Relacional-Diseno-y-Pruebas-POOB    # Laboratorio 2: diseño y pruebas de la calculadora relacional
@@ -49,6 +51,8 @@ El curso va de los conceptos de clases y objetos a aplicaciones completas con in
 - Prácticas de XP: diseño simple, refactorización y propiedad colectiva del código.
 
 ## Cosas a tener en cuenta
+
+- El preparcial Ecitroniks es material de clase de autor sin identificar, no una entrega propia.
 
 - Cada laboratorio parte de un proyecto base de BlueJ; el 3 y el 6 trabajan sobre el mismo autómata, `replicate`.
 - El laboratorio 2 conserva solo el enunciado: su código no llegó a subirse.

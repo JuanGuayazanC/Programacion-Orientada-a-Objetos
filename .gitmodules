@@ -33,3 +33,7 @@
 [submodule "Parciales/ECISanitas-POOB"]
 	path = Parciales/ECISanitas-POOB
 	url = https://github.com/JuanGuayazanC/ECISanitas-POOB.git
+[submodule "Recursos/Ecitroniks-Preparcial-POOB"]
+	path = Recursos/Ecitroniks-Preparcial-POOB
+	url = https://github.com/JuanGuayazanC/Ecitroniks-Preparcial-POOB.git
+	branch = main
