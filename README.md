@@ -1,4 +1,4 @@
-﻿# Programación Orientada a Objetos (POOB)
+# Programación Orientada a Objetos (POOB)
 
 Agrupa las actividades académicas del curso: laboratorios, el parcial del primer tercio, un recurso y los dos proyectos.
 
