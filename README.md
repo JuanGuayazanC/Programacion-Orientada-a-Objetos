@@ -1,6 +1,6 @@
-# Programación Orientada a Objetos (POOB)
+﻿# Programación Orientada a Objetos (POOB)
 
-Agrupa las actividades académicas del curso: laboratorios, el parcial del primer tercio y los dos proyectos.
+Agrupa las actividades académicas del curso: laboratorios, el parcial del primer tercio, un recurso y los dos proyectos.
 
 Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
@@ -17,8 +17,6 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 
 ```
 📦 Programacion-Orientada-a-Objetos
- ┣ 📂 Recursos/                                       # Material de clase
- ┃ ┗ 🔗 Ecitroniks-Preparcial-POOB                     # Recurso: preparcial Ecitroniks
  ┣ 📂 Laboratorios/                                   # Laboratorios del curso, en orden
  ┃ ┣ 🔗 Formas-Geometricas-y-Torre-de-Hanoi-POOB        # Laboratorio 1: clases y objetos con el proyecto shapes
  ┃ ┣ 🔗 Calculadora-Relacional-Diseno-y-Pruebas-POOB    # Laboratorio 2: diseño y pruebas de la calculadora relacional
@@ -28,6 +26,8 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┗ 🔗 Persistencia-Replicate-POOB                     # Laboratorio 6: persistencia en replicate
  ┣ 📂 Parciales/                                      # Parciales
  ┃ ┗ 🔗 ECISanitas-POOB                                 # Parcial del primer tercio: modelo de clases de ECISanitas
+ ┣ 📂 Recursos/                                       # Material de clase
+ ┃ ┗ 🔗 Ecitroniks-Preparcial-POOB                      # Recurso: preparcial del primer tercio
  ┣ 📂 Proyectos/                                      # Proyectos del curso
  ┃ ┣ 🔗 TILTING-TILES-POOB                              # Proyecto inicial: rompecabezas de fichas que se inclinan
  ┃ ┗ 🔗 POOBvsZOMBIES-POOB                              # Proyecto final: juego de plantas contra zombis
@@ -52,10 +52,9 @@ El curso va de los conceptos de clases y objetos a aplicaciones completas con in
 
 ## Cosas a tener en cuenta
 
-- El preparcial Ecitroniks es material de clase de autor sin identificar, no una entrega propia.
-
 - Cada laboratorio parte de un proyecto base de BlueJ; el 3 y el 6 trabajan sobre el mismo autómata, `replicate`.
 - El laboratorio 2 conserva solo el enunciado: su código no llegó a subirse.
+- El preparcial Ecitroniks es material de clase de autor sin identificar, no una entrega propia.
 - Los proyectos se hicieron en equipo y se entregaron por ciclos.
 
 ## Herramientas
