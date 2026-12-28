@@ -13,6 +13,12 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 **Profesores:** SANTIAGO ROCHA DURÁN y MARÍA IRMA DÍAZ ROZO  
 **Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
+## Información académica
+
+**Unidad académica:** Decanatura de Ingeniería de Sistemas (ISIS)  
+**Centro de estudios:** Ingeniería de Software  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
